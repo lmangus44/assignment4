@@ -1,6 +1,6 @@
 FROM fedora:latest
 RUN dnf -y upgrade \
-    && dnf install -y tuxpaint vim httpd
+    && dnf install -y httpd
 # COPY myinfo.html /var/www/html/
 COPY data Containerfile
 EXPOSE 80
